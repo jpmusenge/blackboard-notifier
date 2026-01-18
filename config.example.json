@@ -1,0 +1,34 @@
+{
+    "blackboard": {
+        "url": "https://blackboard.rustcollege.edu",
+        "username": "YOUR_BLACKBOARD_USERNAME",
+        "password": "YOUR_BLACKBOARD_PASSWORD"
+    },
+    "email": {
+        "enabled": true,
+        "smtp_server": "smtp.gmail.com",
+        "smtp_port": 587,
+        "sender_email": "your-notification-email@gmail.com",
+        "sender_password": "your-app-password",
+        "recipient_email": "Joseph.Musenge@rustcollege.edu",
+        "use_tls": true
+    },
+    "twilio": {
+        "enabled": false,
+        "account_sid": "YOUR_TWILIO_ACCOUNT_SID",
+        "auth_token": "YOUR_TWILIO_AUTH_TOKEN",
+        "from_number": "+1234567890",
+        "to_number": "+1234567890"
+    },
+    "discord": {
+        "enabled": false,
+        "webhook_url": "https://discord.com/api/webhooks/YOUR_WEBHOOK_URL"
+    },
+    "pushover": {
+        "enabled": false,
+        "user_key": "YOUR_PUSHOVER_USER_KEY",
+        "api_token": "YOUR_PUSHOVER_API_TOKEN"
+    },
+    "state_file": "notifier_state.json",
+    "check_interval_minutes": 15
+}
